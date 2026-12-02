@@ -1,4 +1,10 @@
-# ⚽ Football Hub
+﻿# ⚽ Football Hub
+
+## Vista previa
+
+![Vista de escritorio](assets/index.png)
+
+![Vista en celular](assets/index-movil.png)
 
 ## 📌 Descripción
 

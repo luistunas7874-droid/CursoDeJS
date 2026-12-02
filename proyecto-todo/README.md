@@ -1,4 +1,10 @@
-# Lista de Tareas
+﻿# Lista de Tareas
+
+## Vista previa
+
+![Vista de escritorio](assets/index.png)
+
+![Vista en celular](assets/index-movil.png)
 
 Aplicación web para organizar tareas, hecha con HTML, CSS y JavaScript. Las tareas se guardan en el navegador, así que siguen ahí al recargar la página.
 

@@ -1,4 +1,10 @@
-# Adivina el Número
+﻿# Adivina el Número
+
+## Vista previa
+
+![Vista de escritorio](assets/index.png)
+
+![Vista en celular](assets/index-movil.png)
 
 Juego en el que hay que adivinar un número secreto entre 1 y 100.
 
