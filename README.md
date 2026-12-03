@@ -44,3 +44,9 @@ CursoDeJS/
 **Luis Andrés Tuñas Esparza** — [@luistunas7874-droid](https://github.com/luistunas7874-droid)
 
 Basado en el repositorio original de [michel-lopez-franco/CursoDeJS](https://github.com/michel-lopez-franco/CursoDeJS).
+
+## Ver en línea
+
+- Adivina el número: https://luistunas7874-droid.github.io/CursoDeJS/Adivina-Num/index.html
+- Football Hub: https://luistunas7874-droid.github.io/CursoDeJS/Football_Hub/index.html
+- Lista de tareas: https://luistunas7874-droid.github.io/CursoDeJS/proyecto-todo/index.html
