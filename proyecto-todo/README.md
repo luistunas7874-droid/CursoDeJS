@@ -43,3 +43,8 @@ proyecto-todo/
 ## Tecnologías
 
 HTML5, CSS3 y JavaScript.
+
+## Ver en línea
+
+- Lista de tareas: https://luistunas7874-droid.github.io/CursoDeJS/proyecto-todo/index.html
+
