@@ -12,8 +12,9 @@
 
 Así se veía antes de rediseñarlo con CSS:
 
-![Primera versión](assets/index-v1.png)
-
+![Escritorio](assets/index-escritorio.png)
+![Móvil](assets/index-movil.jpeg)
+![Primera versión](assets/index-prueba.png)
 Juego en el que hay que adivinar un número secreto entre 1 y 100.
 
 ## Cómo se juega
