@@ -2,9 +2,17 @@
 
 ## Vista previa
 
+### Versión actual
+
 ![Vista de escritorio](assets/index.png)
 
 ![Vista en celular](assets/index-movil.png)
+
+### Primera versión
+
+Así se veía antes de rediseñarlo con CSS:
+
+![Primera versión](assets/index-v1.png)
 
 Juego en el que hay que adivinar un número secreto entre 1 y 100.
 
